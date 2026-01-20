@@ -1,0 +1,12 @@
+
+username :- wardrobeAdmin
+Passsword :-BDfN5CDcmuBgAmU9
+
+
+mongodb+srv://wardrobeAdmin:BDfN5CDcmuBgAmU9@digital-wardrobe-cluste.fo5df63.mongodb.net/?appName=digital-wardrobe-cluster
+
+
+
+
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NmU1YTQ3ZTc5MzA5YWUwYjNkNDA3NyIsImlhdCI6MTc2ODgzOTk2NiwiZXhwIjoxNzY5NDQ0NzY2fQ.9anAUcuzKsSrazhk392I_qBlIB3yV8JedaGxEbarrQs
